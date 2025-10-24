@@ -1,0 +1,8 @@
+<div class="card"><div class="card-header">Assistant</div><div class="card-body"><div id="chat" style="border:1px solid #f1d9c2;border-radius:10px;padding:10px;height:260px;overflow:auto;background:#fff"></div><div style="display:flex; gap:8px; margin-top:8px"><input id="msg" placeholder="Ask about hospitals, rules, compatibility..." style="flex:1" /><button class="btn" id="send">Send</button></div></div></div>
+<script>
+const chat=document.getElementById('chat');
+const msg=document.getElementById('msg');
+const send=document.getElementById('send');
+function add(role,text){const div=document.createElement('div');div.textContent=(role==='user'?'You: ':'Bot: ')+text;chat.appendChild(div);chat.scrollTop=chat.scrollHeight}
+send.onclick=async()=>{if(!msg.value) return;const text=msg.value;add('user',text);msg.value='';const res=await fetch('/chatbot/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text})});const data=await res.json();add('bot',data.reply)}
+</script>

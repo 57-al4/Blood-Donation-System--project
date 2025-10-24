@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="<%= typeof lang !== 'undefined' ? lang : 'en' %>" dir="<%= typeof dir !== 'undefined' ? dir : 'ltr' %>">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%= title ? title + ' — ' : '' %><%= appName || 'Easy Blood' %></title>
+    <link rel="stylesheet" href="/public/css/theme.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="nav container">
+        <a href="/" style="font-weight:800">🩸 Easy Blood</a>
+        <a href="/donor"><%= (t && t('nav.donor')) || 'Donor' %></a>
+        <a href="/receiver"><%= (t && t('nav.receiver')) || 'Receiver' %></a>
+        <a href="/hospital"><%= (t && t('nav.hospital')) || 'Hospital' %></a>
+        <a href="/admin"><%= (t && t('nav.admin')) || 'Admin' %></a>
+        <a href="/events"><%= (t && t('nav.events')) || 'Events' %></a>
+        <a href="/reports"><%= (t && t('nav.reports')) || 'Reports' %></a>
+        <a href="/gamification"><%= (t && t('nav.gamification')) || 'Gamification' %></a>
+        <a href="/payments"><%= (t && t('nav.payments')) || 'Donate' %></a>
+        <a href="/chatbot"><%= (t && t('nav.chatbot')) || 'Assistant' %></a>
+        <span style="flex:1"></span>
+        <a href="/auth/login"><%= (t && t('auth.login')) || 'Login' %></a>
+        <a href="/auth/signup"><%= (t && t('auth.signup')) || 'Sign up' %></a>
+        <button class="btn ghost" data-lang-toggle style="margin-left:8px">اردو</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <%- body %>
+    </main>
+
+    <footer class="footer">
+      Made with ❤️ using Node.js, Express, EJS & MySQL
+    </footer>
+
+    <script src="/public/js/main.js"></script>
+  </body>
+</html>
