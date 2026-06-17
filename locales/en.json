@@ -1,0 +1,13 @@
+{
+  "nav.donor": "Donor",
+  "nav.receiver": "Receiver",
+  "nav.hospital": "Hospital",
+  "nav.admin": "Admin",
+  "nav.events": "Events",
+  "nav.reports": "Reports",
+  "nav.gamification": "Gamification",
+  "nav.payments": "Donate",
+  "nav.chatbot": "Assistant",
+  "auth.login": "Login",
+  "auth.signup": "Sign up"
+}

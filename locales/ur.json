@@ -1,0 +1,13 @@
+{
+  "nav.donor": "ڈونر",
+  "nav.receiver": "ریسیور",
+  "nav.hospital": "ہسپتال",
+  "nav.admin": "ایڈمن",
+  "nav.events": "ایونٹس",
+  "nav.reports": "رپورٹس",
+  "nav.gamification": "گیمیفیکیشن",
+  "nav.payments": "عطیہ",
+  "nav.chatbot": "اسسٹنٹ",
+  "auth.login": "لاگ اِن",
+  "auth.signup": "سائن اَپ"
+}

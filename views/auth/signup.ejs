@@ -1,0 +1,18 @@
+<div class="card">
+  <div class="card-header">Sign up</div>
+  <div class="card-body">
+    <form method="post" action="/auth/signup">
+      <div style="display:grid; gap:10px; max-width:520px">
+        <input name="name" placeholder="Full name" required />
+        <input name="email" type="email" placeholder="Email" required />
+        <input name="password" type="password" placeholder="Password" required />
+        <select name="role" required>
+          <option value="donor">Donor</option>
+          <option value="receiver">Receiver</option>
+          <option value="hospital">Hospital</option>
+        </select>
+        <button class="btn" type="submit">Create account</button>
+      </div>
+    </form>
+  </div>
+</div>
